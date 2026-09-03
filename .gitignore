@@ -6,11 +6,9 @@ yarn-error.log*
 
 # Environment variables
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production
-.env.production.local
+.env.*
+!.env.example
+!.env.production.example
 
 # Logs
 logs
@@ -41,13 +39,21 @@ Thumbs.db
 *.swp
 *.swo
 
-# Deployment scripts (uncomment if you want to commit them)
-# deploy.sh
+# Database dumps containing real user data / PII (schema files are kept)
+Database/*_local_export.sql
 
-# Database files (be careful with these)
-# *.sql
-# *.db
-# *.sqlite
+# One-off migration scripts (contained hardcoded DB credentials)
+/fix-database.js
+/finish-import.js
+/import-to-railway.js
+/backend/temp-init-endpoint.js
+
+# Stray office documents
+*.docx
+
+# Generated reports (local only)
+/APP_REPORT.md
+/report/
 
 # Temporary files
 *.tmp
