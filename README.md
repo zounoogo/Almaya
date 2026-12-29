@@ -35,4 +35,4 @@ npm start
 ## More
 
 - [DEPLOYMENT.md](./DEPLOYMENT.md): how to deploy it on Railway and Vercel
-- [CONFIGURATION.md](./CONFIGURATION.md): environment variables and credentails
+- [CONFIGURATION.md](./CONFIGURATION.md): environment variables and credentials
